@@ -4,7 +4,7 @@
 
 ### Every little milestone, neatly recorded.
 
-A colourful school records web app for **Grades 1–3**
+A colourful school records web app for **Primary Grades**
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
