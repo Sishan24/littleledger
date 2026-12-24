@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body { font-family: Nunito, 'Noto Sans Devanagari', sans-serif; background: #F7F9FF; color: #1E2352; }
+input, select { border: 2px solid #D5DAF5; border-radius: .75rem; padding: .6rem .8rem; background: white; }
+button { min-height: 44px; border-radius: .75rem; padding: .5rem 1rem; font-weight: 700; cursor: pointer; }
+.btn { background: #3730A3; color: white; }
+.soft { background: #E0E7FF; color: #3730A3; }
+:focus-visible { outline: 3px solid #F59E0B; outline-offset: 2px; }
